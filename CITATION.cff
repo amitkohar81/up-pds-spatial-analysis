@@ -3,8 +3,22 @@ title: "Spatial Stratification and Contractor Operating Cost Economics in Public
 message: "If you use this spatial dataset, classification pipeline, or empirical benchmark in your research, please cite this repository and the accompanying paper."
 type: software
 authors:
+  - family-names: "Kumar"
+    given-names: "Vikas"
+    affiliation: "Ivey Business School, Western University"
+    orcid: "https://orcid.org/0000-0002-9149-6413"
+  - family-names: "Raz"
+    given-names: "Gal"
+    affiliation: "Ivey Business School, Western University"
+    orcid: "https://orcid.org/0000-0003-4985-400X"
+  - family-names: "Jakhar"
+    given-names: "Suresh"
+    affiliation: "Indian Institute of Management, Lucknow, India"
+    orcid: "https://orcid.org/00000-0003-4733-6129"
   - family-names: "Kohar"
     given-names: "Amit"
+    affiliation: "Indian Institute of Management, Lucknow, India"
+    orcid: "https://orcid.org/0009-0005-5885-357X"
 repository-code: "https://github.com/amitkohar81/up-pds-spatial-analysis"
 keywords:
   - Public Distribution System
