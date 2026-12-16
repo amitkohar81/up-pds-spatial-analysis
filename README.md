@@ -142,7 +142,7 @@ END
 
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone [https://github.com/YOUR-GITHUB-USERNAME/up-pds-spatial-analysis.git](https://github.com/YOUR-GITHUB-USERNAME/up-pds-spatial-analysis.git)
+   git clone [https://github.com/amitkohar81/up-pds-spatial-analysis.git](https://github.com/amitkohar81/up-pds-spatial-analysis.git)
    cd up-pds-spatial-analysis
    pip install -r requirements.txt
    ```
