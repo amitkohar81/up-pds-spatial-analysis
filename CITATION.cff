@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Spatial Stratification and Contractor Operating Cost Economics in Public Distribution Networks"
+message: "If you use this spatial dataset, classification pipeline, or empirical benchmark in your research, please cite this repository and the accompanying paper."
+type: software
+authors:
+  - family-names: "Kohar"
+    given-names: "Amit"
+repository-code: "https://github.com/amitkohar81/up-pds-spatial-analysis"
+keywords:
+  - Public Distribution System
+  - Last-Mile Logistics
+  - Spatial Stratification
+  - Electric Vehicle Fleet Planning
+  - Uttar Pradesh
+  - Operations Management
+license: MIT
+version: 1.0.0
+date-released: 2026-12-16

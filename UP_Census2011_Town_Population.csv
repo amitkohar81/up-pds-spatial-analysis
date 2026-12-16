@@ -1,0 +1,916 @@
+District,Town_Name,Census_2011_Pop
+Saharanpur,Behat (NP),20474
+Saharanpur,Chhutmalpur (CT),14274
+Saharanpur,Saharanpur (M Corp.),705478
+Saharanpur,Gagalhedi Must. (CT),7776
+Saharanpur,Malhipur (CT),6720
+Saharanpur,Kailashpur (CT),11422
+Saharanpur,Chilkana Sultanpur (NP),19501
+Saharanpur,Sarsawa (NPP),18956
+Saharanpur,Nakur (NPP),22712
+Saharanpur,Ambehta (NP),15739
+Saharanpur,Gangoh (NPP),59279
+Saharanpur,Titron (NP),10898
+Saharanpur,Deoband (NPP),97037
+Saharanpur,Ramdaspur Urf Nagal (CT),5730
+Saharanpur,Nanauta (NP),22551
+Saharanpur,Rampur Maniharan (NP),27979
+Muzaffarnagar,Un (NP),15124
+Muzaffarnagar,Jansath (NP),19786
+Muzaffarnagar,Khatauli Rural (CT),14949
+Muzaffarnagar,Shekhpura (CT),9529
+Muzaffarnagar,Khanupur (CT),6681
+Muzaffarnagar,Khatauli (NPP),72949
+Muzaffarnagar,Shahpur (NP),20154
+Muzaffarnagar,Budhana (NP),39867
+Muzaffarnagar,Sisauli (NP),15091
+Muzaffarnagar,Kukra (CT),29454
+Muzaffarnagar,Almaspur (CT),13318
+Muzaffarnagar,Shahbudinpur (CT),25157
+Muzaffarnagar,Bhokarhedi (NP),17829
+Muzaffarnagar,Sarwat (CT),34846
+Muzaffarnagar,Charthawal (NP),20653
+Muzaffarnagar,Purquazi (NP),27516
+Muzaffarnagar,Jalalabad (NP),27921
+Muzaffarnagar,Thana Bhawan (NP),36669
+Muzaffarnagar,Garhi Pukhta (NP),11748
+Muzaffarnagar,Banat (NP),20728
+Muzaffarnagar,Shamli (NPP),107266
+Muzaffarnagar,Ailam (NP),12110
+Muzaffarnagar,Kandhla (NPP),46796
+Muzaffarnagar,Kairana (NPP),89000
+Muzaffarnagar,Jhinjhana (NP),18740
+Muzaffarnagar,Muzaffarnagar (NPP),392768
+Muzaffarnagar,Miranpur (NP),29283
+Bijnor,Sahanpur (NP),21639
+Bijnor,Noorpur (NPP),38806
+Bijnor,Alhaipur (CT),9064
+Bijnor,Dhampur Husainpur (CT),6752
+Bijnor,Sadruddin Nagar (CT),3506
+Bijnor,Sahaspur (NP),24463
+Bijnor,Seohara (NPP),48557
+Bijnor,Nehtaur (NPP),47834
+Bijnor,Dhampur (NPP),50997
+Bijnor,Sherkot (NPP),62226
+Bijnor,Afzalgarh (NPP),29101
+Bijnor,Kotwali (CT),11221
+Bijnor,Warhapur (NP),23456
+Bijnor,Nagina (NPP),95246
+Bijnor,Mukrampur Khema (CT),14089
+Bijnor,Rashidpur Garhi (CT),7870
+Bijnor,Haldaur (NPP),19567
+Bijnor,Jhalu (NP),20978
+Bijnor,Bijnor (NPP),93297
+Bijnor,Mandawar (NP),21078
+Bijnor,Tatarpur Lallu (CT),7847
+Bijnor,Kiratpur (NPP),61186
+Bijnor,Jalalabad (NP),20360
+Bijnor,Najibabad (NPP),88535
+Bijnor,Chandpur (NPP),83441
+Bijnor,Basta (CT),8697
+Moradabad,Thakurdwara (NPP),44255
+Moradabad,Bahjoi (NPP),37037
+Moradabad,Sambhal (NPP),220813
+Moradabad,Sirsi (NP),26519
+Moradabad,Rustamnagar Sahaspur (CT),18677
+Moradabad,Bilari (NPP),37567
+Moradabad,Kundarki (NP),29951
+Moradabad,Narauli (NP),18346
+Moradabad,Pakbara (CT),36728
+Moradabad,Got (CT),6599
+Moradabad,Moradabad (M Corp.),887871
+Moradabad,Bhojpur Dharampur (NP),31305
+Moradabad,Gadhi (CT),9933
+Moradabad,Umri Kalan (NP),17803
+Moradabad,Kanth (NP),26381
+Moradabad,Barwara Mazra (CT),9455
+Moradabad,Chandausi (NPP),114383
+Rampur,Maswasi (NP),17737
+Rampur,Suar (NPP),32158
+Rampur,Tanda (NPP),48059
+Rampur,Bilaspur (NPP),43908
+Rampur,Kemri (NP),28698
+Rampur,Rampur (NPP),325313
+Rampur,Saijni Nankar (CT),8572
+Rampur,Ajitpur (CT),15373
+Rampur,Shahabad (NP),38276
+Rampur,Milak (NPP),30553
+Jyotiba Phule Nagar,Dhanaura (NPP),30007
+Jyotiba Phule Nagar,Bachhraon (NPP),31101
+Jyotiba Phule Nagar,Gajraula (NP),55048
+Jyotiba Phule Nagar,Naugawan Sadat (NP),32954
+Jyotiba Phule Nagar,Amroha (NPP),198471
+Jyotiba Phule Nagar,Joya (NP),18377
+Jyotiba Phule Nagar,Beelna (CT),7024
+Jyotiba Phule Nagar,Hasanpur (NPP),61243
+Jyotiba Phule Nagar,Ujhari (NP),24488
+Meerut,Karnawal (NP),11663
+Meerut,Amehra Adipur (CT),5485
+Meerut,Sindhawali (CT),5335
+Meerut,Kharkhoda (NP),14364
+Meerut,Sewalkhas (NP),24882
+Meerut,Meerut (CB),93312
+Meerut,Meerut (M Corp.),1305429
+Meerut,Kithaur (NP),27933
+Meerut,Parikshitgarh (NP),19830
+Meerut,Mawana (NPP),81443
+Meerut,Hastinapur (NP),26452
+Meerut,Bahsuma (NP),11753
+Meerut,Phalauda (NP),19908
+Meerut,Lawar (NP),22024
+Meerut,Daurala (NP),19776
+Meerut,Sardhana (NPP),58252
+Meerut,Aminagar Urf Bhurbaral (CT),6141
+Meerut,Mohiuddinpur (CT),5200
+Baghpat,Chhaprauli (NP),18970
+Baghpat,Tikri (NP),14092
+Baghpat,Doghat (NP),14166
+Baghpat,Baraut (NPP),103764
+Baghpat,Baghpat (NPP),50310
+Baghpat,Agarwal Mandi (Tatiri) (NP),13873
+Baghpat,Aminagar Sarai (NP),11174
+Baghpat,Khekada (NP),48676
+Ghaziabad,Patala (NP),9500
+Ghaziabad,Babugarh (NP),5452
+Ghaziabad,Hapur (NPP),262983
+Ghaziabad,Pilkhuwa (NPP),83736
+Ghaziabad,Khora (CT),190005
+Ghaziabad,Banthla (CT),5766
+Ghaziabad,Haqiqatpur Urf Khudawas (CT),15324
+Ghaziabad,Pavi Sadakpur (CT),757
+Ghaziabad,Dasna (NP),34914
+Ghaziabad,Ghaziabad (M Corp.),1648643
+Ghaziabad,Loni (NPP),516082
+Ghaziabad,Ordnance Factory Muradnagar (CT),7569
+Ghaziabad,Begumabad Budhana (CT),19898
+Ghaziabad,Bisokhar (CT),14332
+Ghaziabad,Aurangabad Gadana (CT),6170
+Ghaziabad,Rori (CT),12350
+Ghaziabad,Sikri Kalan (CT),7037
+Ghaziabad,Muradgram Pur Pursi (CT),5120
+Ghaziabad,Basantpur Saitli (CT),5563
+Ghaziabad,Abupur (CT),6247
+Ghaziabad,Muradnagar (NPP),95208
+Ghaziabad,Faridnagar (NP),12785
+Ghaziabad,Modinagar (NPP),130325
+Ghaziabad,Niwari (NP),9205
+Ghaziabad,Garhmukhteshwar (NPP),46077
+Ghaziabad,Buxer (CT),11499
+Gautam Buddha Nagar,Dadri (NPP),91189
+Gautam Buddha Nagar,Chipyana Buzurg (CT),17400
+Gautam Buddha Nagar,Chhapraula (CT),15154
+Gautam Buddha Nagar,Patadi (CT),8479
+Gautam Buddha Nagar,Noida (CT),637272
+Gautam Buddha Nagar,Salarpur Khadar (CT),13600
+Gautam Buddha Nagar,Bilaspur (NP),8980
+Gautam Buddha Nagar,Dankaur (NP),13520
+Gautam Buddha Nagar,Greater Noida (CT),102054
+Gautam Buddha Nagar,Kherli Hafizpur (CT),7932
+Gautam Buddha Nagar,Rabupura (NP),15454
+Gautam Buddha Nagar,Jahangirpur (NP),11006
+Gautam Buddha Nagar,Jewar (NP),32269
+Bulandshahr ,Sikandrabad (NPP),81028
+Bulandshahr ,Hasangarh (CT),6541
+Bulandshahr ,Khurja (NPP),111062
+Bulandshahr ,Chhatari (NP),11373
+Bulandshahr ,Pahasu (NP),20672
+Bulandshahr ,Shikarpur (NPP),37969
+Bulandshahr ,Naraura (NP),22775
+Bulandshahr ,Dibai (NPP),39818
+Bulandshahr ,Jahangirabad (NPP),59858
+Bulandshahr ,Khurja Rural (CT),21383
+Bulandshahr ,Anupshahr (NPP),29087
+Bulandshahr ,Bugrasi (NP),14992
+Bulandshahr ,Siana (NPP),44415
+Bulandshahr ,Bhawan Bahadur Nagar (NP),10188
+Bulandshahr ,Bahalimpura (CT),4921
+Bulandshahr ,Gulaothi (NPP),50823
+Bulandshahr ,Bulandshahr (NPP),222519
+Bulandshahr ,Aurangabad (NP),26544
+Bulandshahr ,Kakod (NP),9213
+Bulandshahr ,Khanpur (NP),17247
+Bulandshahr ,Maina Maujpur (CT),7351
+Aligarh,Jatari (NP),18387
+Aligarh,Dhanipur (CT),20511
+Aligarh,Dhaurra Mafi (CT),13241
+Aligarh,Ramgarh Panjoopur (CT),18897
+Aligarh,Manjoor Garhi (CT),9381
+Aligarh,Rampur (CT),5499
+Aligarh,Kwarasi (CT),15763
+Aligarh,Deosaini (CT),6920
+Aligarh,Ashrafpur Jalal (CT),11785
+Aligarh,Sarsaul (CT),9267
+Aligarh,Qasimpur Power House Colony (CT),7791
+Aligarh,Vijaigarh (NP),7124
+Aligarh,Pilkhana (NP),11518
+Aligarh,Kauriaganj (NP),12244
+Aligarh,Jalali (NP),20238
+Aligarh,Aligarh (M Corp.),874408
+Aligarh,Harduaganj (NP),13690
+Aligarh,Gangiri (CT),5576
+Aligarh,Chharra Rafatpur (NP),21146
+Aligarh,Atrauli (NPP),50412
+Aligarh,Gabhana (CT),5886
+Aligarh,Khair (NPP),35751
+Aligarh,Iglas (NP),15478
+Aligarh,Beswan (NP),6278
+Mahamaya Nagar,Sasni (NP),13291
+Mahamaya Nagar,Sikandrarao (NPP),46038
+Mahamaya Nagar,Purdilnagar (NP),21885
+Mahamaya Nagar,Hasayan (NP),6621
+Mahamaya Nagar,Mendu (NP),14484
+Mahamaya Nagar,Hathras (NPP + OG),143020
+Mahamaya Nagar,Mursan (NP),13637
+Mahamaya Nagar,Devinagar (CT),5982
+Mahamaya Nagar,Hathras Dehat (CT),11620
+Mahamaya Nagar,Garhi Tamana (CT),6269
+Mahamaya Nagar,Sadabad (NP),40926
+Mahamaya Nagar,Sahpau (NP),8920
+Mathura,Kosi Kalan (NPP + OG),60074
+Mathura,Ranchi Bangar (CT),12536
+Mathura,Birjapur (CT),8862
+Mathura,Pali Khera (CT),8632
+Mathura,Bakalpur Mathura (CT),14455
+Mathura,Rajpur Bangar (CT),8683
+Mathura,Mathura (CB),25681
+Mathura,Mathura (NPP),349909
+Mathura,Saunkh (NP),9556
+Mathura,Govardhan (NP),22576
+Mathura,Radhakund (NP),7511
+Mathura,Vrindavan (NPP),63005
+Mathura,Farah (NP),10412
+Mathura,Isapur Banger (CT),6280
+Mathura,Baldeo (NP),11813
+Mathura,Mahaban (NP),10995
+Mathura,Gokul (NP),4916
+Mathura,Raya (NP),21344
+Mathura,Bajna (NP),8991
+Mathura,Chaumuhan (NP),13173
+Mathura,Chhata (NP),23537
+Mathura,Barsana (NP),11184
+Mathura,Nandgaon (NP),11517
+Mathura,Aurangabad Bangar (CT),15792
+Mathura,Bad (CT),14559
+Agra,Etmadpur (NPP),21897
+Agra,Fatehabad (NP),23278
+Agra,Shamsabad (NPP),33144
+Agra,Kheragarh (NP),21470
+Agra,Jagner (NP),11575
+Agra,Runkata (CT),15582
+Agra,Fatehpur Sikri (NPP),32905
+Agra,Kiraoali (NP),23788
+Agra,Achhnera (NPP),22781
+Agra,Nainana Jat (CT),12941
+Agra,Dhanauli (CT),28990
+Agra,Azizpur (CT),11103
+Agra,Pinahat (NP),18709
+Agra,Nainana-Brahman (CT),4500
+Agra,Rohta (CT),12063
+Agra,Deoretha (CT),12335
+Agra,Kalwari (CT),13269
+Agra,Patholi (CT),7884
+Agra,Dehtora (CT),16020
+Agra,Artauni (CT),6061
+Agra,Agra (CB),53053
+Agra,Agra (M Corp.),1585704
+Agra,Swamibagh (NP),2039
+Agra,Dayalbagh (NP),2830
+Agra,Khandauli (CT),8625
+Agra,Kaulakha (CT),5438
+Agra,Bah (NPP),16211
+Firozabad,Tundla (NPP),50423
+Firozabad,Tundla Railway Colony (CT),7404
+Firozabad,Tundla Kham (CT),7079
+Firozabad,Firozabad (NPP),604214
+Firozabad,Fariha (NP),6887
+Firozabad,Jasrana (NP),10648
+Firozabad,Shikohabad (NPP),107404
+Firozabad,Sirsaganj (NPP + OG),32098
+Firozabad,Makhanpur (CT),7012
+Mainpuri,Kuraoali (NP),24969
+Mainpuri,Jyoti Khuriya (NP),5665
+Mainpuri,Ghiraur (NP),15911
+Mainpuri,Mainpuri (NPP + OG),136557
+Mainpuri,Karhal (NP),27701
+Mainpuri,Bhogaon (NP),30874
+Mainpuri,Bewar (NP),23729
+Mainpuri,Kusmara (NP),11938
+Mainpuri,Kishni (NP),11098
+Budaun,Gawan (NP),9568
+Budaun,Dataganj (NP),26244
+Budaun,Allapur (NP),23985
+Budaun,Kakrala (NPP),37986
+Budaun,Sakhanu (NP),10627
+Budaun,Gulariya (NP),5539
+Budaun,Kunwargaon (NP),8053
+Budaun,Budaun (NPP),159285
+Budaun,Ujhani (NPP),62039
+Budaun,Kachhla (NP),9471
+Budaun,Usawan (NP),13327
+Budaun,Sahaswan (NPP),66204
+Budaun,Rudayan (NP),7620
+Budaun,Wazirganj (NP),21844
+Budaun,Saidpur (NP),15545
+Budaun,Bisauli (NPP),32780
+Budaun,Mundiya (NP),6384
+Budaun,Faizganj (NP),12334
+Budaun,Islamnagar (NP),31022
+Budaun,Gunnaur (NP),23665
+Budaun,Babrala (NP),18108
+Budaun,Bilsi (NPP),26604
+Budaun,Usehat (NP),16361
+Bareilly,Baheri (NPP),68413
+Bareilly,Hafiz Ganj (CT),9447
+Bareilly,Nawabganj (NPP),39241
+Bareilly,Sainthal (NP),15332
+Bareilly,Kakgaina (CT),17949
+Bareilly,Pipalsana Chaudhari (CT),9713
+Bareilly,Parsona (CT),6946
+Bareilly,Padarathpur (CT),8852
+Bareilly,Mohenpur (CT),21812
+Bareilly,Saidpur Khajuria (CT),9439
+Bareilly,Kandharpur (CT),11191
+Bareilly,Kareli (CT),11554
+Bareilly,Rithora (NP),17186
+Bareilly,Thiriya Nizamat Khan (NP),23184
+Bareilly,Bareilly (CB),30003
+Bareilly,Bareilly (M Corp.),903668
+Bareilly,Dhaura Tanda (NP),23727
+Bareilly,Iffco Census Village (CT),4014
+Bareilly,Sirauli (NP),23650
+Bareilly,Aonla (NPP),55629
+Bareilly,Bisharatganj (NP),15975
+Bareilly,Shahi (NP),16950
+Bareilly,Fatehganj Pashchimi (NP),26607
+Bareilly,Mirganj (NP),17542
+Bareilly,Shishgarh (NP),25815
+Bareilly,Shergarh (NP),16247
+Bareilly,Deoranian (NP),20815
+Bareilly,Richha (NP),20977
+Bareilly,Faridpur (NP),7673
+Bareilly,Fatehganj Purvi (NP),9480
+Bareilly,Faridpur (NPP),78249
+Pilibhit,Gulariya Bhindara (NP),6172
+Pilibhit,Nyoria Husainpur (NP),21812
+Pilibhit,Jahanabad (NP),14328
+Pilibhit,Pilibhit (NPP),127988
+Pilibhit,Pakriya Naugwan Mustqil (CT),17472
+Pilibhit,Barha (CT),10803
+Pilibhit,Barkhera (NP),11964
+Pilibhit,Bisalpur (NPP),73551
+Pilibhit,Bilsanda (NP),16036
+Pilibhit,Kalinagar (NP),11282
+Pilibhit,Puranpur (NPP),40007
+Shahjahanpur,Khutar (NP),17423
+Shahjahanpur,Powayan (NP),28613
+Shahjahanpur,Khudaganj (NP),14737
+Shahjahanpur,Katra (NP),32440
+Shahjahanpur,Tilhar (NPP),61444
+Shahjahanpur,Railway Settlement Roza (NP),11489
+Shahjahanpur,Shahjahanpur (NPP),329736
+Shahjahanpur,Shahjahanpur (CB),18116
+Shahjahanpur,Kanth (NP),27137
+Shahjahanpur,Jalalabad (NPP),38202
+Shahjahanpur,Allahganj (NP),14755
+Kheri,Singahi Bhiraura (NP),19196
+Kheri,Suthana Barsola (CT),9936
+Kheri,Paliya Kalan (NPP),41126
+Kheri,Mailani (NP),13416
+Kheri,Gola Gokaran Nath (NPP),60172
+Kheri,Lalhapur (CT),10784
+Kheri,Mohammadi (NPP),44968
+Kheri,Barwar (NP),14196
+Kheri,Maigal Ganj (CT),11325
+Kheri,Lakhimpur (NPP),151993
+Kheri,Kheri (NP),33355
+Kheri,Oel Dhakwa (NP),12958
+Kheri,Saidhari (CT),13092
+Kheri,Dhaurehra (NP),24518
+Sitapur,Maholi (NP),21331
+Sitapur,Misrikh-cum-Neemsar (NPP),18388
+Sitapur,Khairabad (NPP),48538
+Sitapur,Sitapur (NPP),177234
+Sitapur,Hargaon (NP),20920
+Sitapur,Naiparapur (CT),10881
+Sitapur,Laharpur (NPP),61990
+Sitapur,Tambaur-cum-Ahamdabad (NP),26052
+Sitapur,Biswan (NPP),55780
+Sitapur,Mahmudabad (NPP),50777
+Sitapur,Paintepur (NP),13917
+Sitapur,Sidhauli (NP),24976
+Hardoi,Shahabad (NPP),80226
+Hardoi,Pihani (NPP),36014
+Hardoi,Pali (NP),18708
+Hardoi,Gopamau (NP),15526
+Hardoi,Hardoi (NPP + OG),197029
+Hardoi,Sandi (NPP),26007
+Hardoi,Bilgram (NPP),29768
+Hardoi,Madhoganj (NP),11523
+Hardoi,Mallawan (NPP),36915
+Hardoi,Kursath (NP),5924
+Hardoi,Kachhauna Patseni (NP),15647
+Hardoi,Beniganj (NP),10173
+Hardoi,Sandila (NPP),58346
+Unnao,Ganj Muradabad (NP),10957
+Unnao,Maurawan (NP),15484
+Unnao,Purwa (NP),24467
+Unnao,Majhara Pipar Ahatmali (CT),25310
+Unnao,Katri Piper Khera (CT),26475
+Unnao,Achalganj (CT),7748
+Unnao,Gangaghat (NPP),84072
+Unnao,Unnao (NPP),177658
+Unnao,Nawabganj (NP),11545
+Unnao,Bighapur (NP),6501
+Unnao,Nyotini (NP),7577
+Unnao,Rasulabad (NP),7928
+Unnao,Hyderabad (NP),7697
+Unnao,Auras (NP),6466
+Unnao,Kursath (NP),6770
+Unnao,Safipur (NP),25688
+Unnao,Ugu (NP),6318
+Unnao,Fatehpur Chaurasi (NP),6715
+Unnao,Bangarmau (NPP),44204
+Unnao,Mohan (NP),15071
+Unnao,Bhagwant Nagar (NP),6995
+Lucknow,Malihabad (NP),17818
+Lucknow,Mahona (NP),8557
+Lucknow,Itaunja (NP),7305
+Lucknow,Bakshi Ka Talab (NP),49166
+Lucknow,Kakori (NP),19403
+Lucknow,Lucknow (M Corp.),2817105
+Lucknow,Lucknow (CB),63003
+Lucknow,Kalli Pashchim (CT),12157
+Lucknow,Sarsawan (CT),10655
+Lucknow,Gosainganj (NP),9649
+Lucknow,Amethi (NP),13530
+Lucknow,Nagram (NP),10648
+Rae Bareli,Bachhrawan (NP),12521
+Rae Bareli,Maharajganj (NP),6673
+Rae Bareli,Jais (NPP),26735
+Rae Bareli,Rae Bareli (NPP),191316
+Rae Bareli,Lalganj (NP),23124
+Rae Bareli,Dalmau (NP),9983
+Rae Bareli,Unchahar (NP),11033
+Rae Bareli,Parsadepur (NP),11853
+Rae Bareli,Salon (NP),14757
+Farrukhabad,Kampil (NP),10281
+Farrukhabad,Kaimganj (NPP),34384
+Farrukhabad,Shamsabad (NP),28454
+Farrukhabad,Farrukhabad-cum-Fatehgarh (NPP),276581
+Farrukhabad,Fatehgarh (CB),14793
+Farrukhabad,Mohammadabad (NP),24687
+Farrukhabad,Kamalganj (NP),15477
+Farrukhabad,Baroun (CT),5886
+Farrukhabad,Amethi Jadid (CT),5642
+Kannauj,Samdhan (NP),31479
+Kannauj,Gursahaiganj (NPP),46060
+Kannauj,Sikanderpur (NP),9209
+Kannauj,Chhibramau (NPP),60986
+Kannauj,Saurikh (NP),12498
+Kannauj,Talgram (NP),11665
+Kannauj,Kannauj (NPP),84862
+Kannauj,Tirwaganj (NP),24082
+Etawah,Jaswantnagar (NPP),28164
+Etawah,Etawah (NPP),256838
+Etawah,Ekdil (NP),11310
+Etawah,Bharthana (NPP),44120
+Etawah,Bakewar (NP),14965
+Etawah,Lakhna (NP),10902
+Auraiya,Bidhuna (NP),32252
+Auraiya,Achhalda (NP),9431
+Auraiya,Babarpur Ajitmal (NP),29284
+Auraiya,Atasu (NP),11568
+Auraiya,Phaphund (NP),17637
+Auraiya,Dibiyapur (NP),27237
+Auraiya,Auraiya (NPP),87736
+Auraiya,Jamuhan (CT),7139
+Auraiya,Kasba Khanpur (CT),11938
+Kanpur Dehat,Rasulabad (NP),22196
+Kanpur Dehat,Jhinjhak (NP),24027
+Kanpur Dehat,Derapur (NP),7533
+Kanpur Dehat,Shivli (NP),8621
+Kanpur Dehat,Rura (NP),16233
+Kanpur Dehat,Akbarpur (NP),20445
+Kanpur Dehat,Raniyan (CT),10011
+Kanpur Dehat,Amraudha (NP),10436
+Kanpur Dehat,Pukhrayan (NPP),24258
+Kanpur Dehat,Ahrauli Shekh (CT),7383
+Kanpur Dehat,Gausganj (CT),8700
+Kanpur Dehat,Sikandra (NP),13580
+Kanpur Nagar,Bilhaur (NPP),20493
+Kanpur Nagar,Shivrajpur (NP),11948
+Kanpur Nagar,Choubepur Kalan (CT),10785
+Kanpur Nagar,Bithoor (NP),11300
+Kanpur Nagar,Kanpur (M Corp. + OG),2768057
+Kanpur Nagar,Kanpur (CB),108534
+Kanpur Nagar,Chakeri (CT),7526
+Kanpur Nagar,Northern Railway Colony (CT),20916
+Kanpur Nagar,Armapur Estate (CT),15463
+Kanpur Nagar,Ghatampur (NPP),40623
+Jalaun ,Rampura (NP),12944
+Jalaun ,Umri (NP),9248
+Jalaun ,Madhogarh (NP),12858
+Jalaun ,Jalaun (NPP),56909
+Jalaun ,Kalpi (NPP),51670
+Jalaun ,Kadaura (NP),14903
+Jalaun ,Orai (NPP + OG),190575
+Jalaun ,Kotra (NP),8390
+Jalaun ,Konch (NPP),53412
+Jalaun ,Nadigaon (NP),7991
+Jhansi,Samthar (NPP),22455
+Jhansi,Babina (CB),27852
+Jhansi,Jhansi Railway Settlement (ITS),13602
+Jhansi,Jhansi (CB),28343
+Jhansi,Jhansi (M Corp.),505693
+Jhansi,Baragaon (NP),8585
+Jhansi,Barua Sagar (NPP),25028
+Jhansi,Deori Singhpura (CT),5800
+Jhansi,Kathera (NP),7533
+Jhansi,Ranipur (NP),18132
+Jhansi,Mauranipur (NPP),58229
+Jhansi,Tondi Fatehpur (NP),11855
+Jhansi,Garautha (NP),10807
+Jhansi,Gursarai (NPP),26869
+Jhansi,Erich (NP),9531
+Jhansi,Chirgaon (NPP),16724
+Jhansi,Moth (NP),12947
+Jhansi,Parichha (CT),7047
+Jhansi,Khailar (CT),13232
+Lalitpur,Talbehat (NP),14176
+Lalitpur,Banguwan Kalan (CT),2706
+Lalitpur,Lalitpur (NPP),133305
+Lalitpur,Pali (NP),9267
+Lalitpur,Mahroni (NP),9415
+Lalitpur,Mahroni Rural (CT),6509
+Hamirpur,Kurara (NP),13408
+Hamirpur,Hamirpur (NPP),35475
+Hamirpur,Sumerpur (NP + OG),39132
+Hamirpur,Rath (NPP),65056
+Hamirpur,Gohand (NP),7503
+Hamirpur,Sarila (NP),9271
+Hamirpur,Maudaha (NPP),40003
+Mahoba,Kul Pahar (NP),20096
+Mahoba,Kharela (NP),13745
+Mahoba,Charkhari (NPP),27760
+Mahoba,Mahoba (NPP),95216
+Mahoba,Kabrai (NP),28564
+Banda,Mataundh (NP),9371
+Banda,Banda (NPP + OG),160473
+Banda,Tindwari (NP),11113
+Banda,Baberu (NP),15156
+Banda,Oran (NP),7212
+Banda,Bisanda Buzurg (NP),11611
+Banda,Atarra (NPP),47419
+Banda,Naraini (NP),13400
+Chitrakoot,Manikpur Sarhat (NP),16467
+Chitrakoot,Chitrakoot Dham (Karwi) (NPP),57402
+Chitrakoot,Karwi Mafi (CT),9024
+Chitrakoot,Rajapur (NP),13439
+Fatehpur,Kora Jahanabad (NP),26359
+Fatehpur,Bindki (NPP),36926
+Fatehpur,Bahuwa (NP),11031
+Fatehpur,Fatehpur (NPP),193193
+Fatehpur,Khaga (NP),35637
+Fatehpur,Kishunpur (NP),7000
+Fatehpur,Hathgram (NP),11847
+Pratapgarh,Manikpur (NP),15435
+Pratapgarh,Kunda (NP),27179
+Pratapgarh,Antu (NP),8504
+Pratapgarh,Bela Pratapgarh (NPP),76133
+Pratapgarh,Pratapgarh City (NP),15071
+Pratapgarh,Katra Medniganj (NP),7931
+Pratapgarh,Dahilamau (CT),6016
+Pratapgarh,Karanpur (CT),8185
+Pratapgarh,Patti (NP),10788
+Kaushambi,Ajhuwa (NP),16936
+Kaushambi,Sirathu (NP),14423
+Kaushambi,Manjhanpur (NP),16457
+Kaushambi,Karari (NP),16467
+Kaushambi,Bharwari (NP),17260
+Kaushambi,Chail (NP),9820
+Kaushambi,Sarai Aquil (NP),19538
+Kaushambi,Kasiya (CT),8490
+Kaushambi,Mahmudpur Taluka Madpur Sult (CT),5065
+Allahabad ,Mau Aima (NP),19645
+Allahabad ,Sirsa (NP),12686
+Allahabad ,Handia (NP),21798
+Allahabad ,Chak Imam Ali (CT),4641
+Allahabad ,Baswar (CT),5552
+Allahabad ,Pura Pandey (CT),4066
+Allahabad ,Chak Babura Alimabad (CT),4876
+Allahabad ,Arail Uparhar (CT),12190
+Allahabad ,Mahewa Patti Pashchim Uparhar (CT),6408
+Allahabad ,Nivi (CT),7125
+Allahabad ,Jasra (CT),5483
+Allahabad ,Shankargarh (NP),17785
+Allahabad ,Shaha Urf Pipalgaon (CT),8342
+Allahabad ,Bihka Urf Pura Mufti (CT),10749
+Allahabad ,Allahabad (CB),26944
+Allahabad ,Allahabad (M Corp.),1112544
+Allahabad ,Jhusi Kohna (CT),20023
+Allahabad ,Sarai Lahur Urf Lahurpur (CT),4406
+Allahabad ,Sarai Abdulmalik (CT),4815
+Allahabad ,Phulpur (NP),22998
+Allahabad ,Jhusi (NP),13878
+Allahabad ,Soraon (CT),10624
+Allahabad ,Lal Gopalganj Nindaura (NP),28288
+Allahabad ,Bharatganj (NP),16345
+Allahabad ,Koraon (NP),14821
+Bara Banki,Fatehpur (NP),35582
+Bara Banki,Ramnagar (NP),14255
+Bara Banki,Dewa (NP),15662
+Bara Banki,Nawabganj (NPP + OG),81486
+Bara Banki,Banki (NP),21317
+Bara Banki,Satrikh (NP),12107
+Bara Banki,Zaidpur (NP),34443
+Bara Banki,Dhakauli (CT),5682
+Bara Banki,Obaree (CT),11858
+Bara Banki,Barel (CT),27207
+Bara Banki,Tikait Nagar (NP),9456
+Bara Banki,Dariyabad (NP),18338
+Bara Banki,Siddhaur (NP),12438
+Bara Banki,Haidergarh (NP),17200
+Bara Banki,Subeha (NP),13772
+Faizabad,Rudauli (NPP),43091
+Faizabad,Bhadarsa (NP),13154
+Faizabad,Faizabad (CB),12391
+Faizabad,Faizabad (NPP),165228
+Faizabad,Ayodhya (NPP),55890
+Faizabad,Gosainganj (NP),12931
+Faizabad,Gaddoo Pur (CT),6478
+Faizabad,Khojn Pur (CT),9618
+Faizabad,Pahar Ganj (CT),7019
+Faizabad,Bikapur (NP),14453
+Ambedkar Nagar,Iltifatganj Bazar (NP),13136
+Ambedkar Nagar,Tanda (NPP),95516
+Ambedkar Nagar,Ashrafpur Kichhauchha (NP),15838
+Ambedkar Nagar,Bhulepur (CT),6445
+Ambedkar Nagar,Jalalpur (NPP),31972
+Ambedkar Nagar,Jalalpur Dehat (CT),6376
+Ambedkar Nagar,Akbarpur (NPP),111447
+Sultanpur,Musafirkhana (NP),7999
+Sultanpur,Kathaura (CT),11605
+Sultanpur,Palpur (CT),5702
+Sultanpur,Nihal Garh Chak Jangla (CT),7345
+Sultanpur,Amethi (NP),13849
+Sultanpur,Korwa (CT),6524
+Sultanpur,Sultanpur (NPP),107640
+Sultanpur,Kasba Sultanpur (CT),8304
+Sultanpur,Koeripur (NP),8927
+Sultanpur,Dostpur (NP),14011
+Sultanpur,Kadipur (NP),8010
+Bahraich,Nanpara (NPP),48337
+Bahraich,Kewalpur (CT),16445
+Bahraich,Risiya Bazar (NP),13750
+Bahraich,Bahraich (NPP),186223
+Bahraich,Jarwal (NP),19289
+Shrawasti,Bhinga (NP),23780
+Shrawasti,Ikauna (NP),14869
+Balrampur,Balrampur (NPP + OG),82488
+Balrampur,Bishunipur (CT),4302
+Balrampur,Tulsipur (NP),24488
+Balrampur,Pachperwa (NP),17220
+Balrampur,Ganwaria Tulsipur (Dehat) (CT),5748
+Balrampur,Utraula (NPP),32145
+Gonda,Khargupur (NP),10472
+Gonda,Gonda (NPP),114046
+Gonda,Janki Nagar (CT),10195
+Gonda,Gird Gonda (CT),14391
+Gonda,Pure Tiwari (CT),4609
+Gonda,Katra (NP),8108
+Gonda,Colonelganj (NPP),29435
+Gonda,Nawabganj (NPP),17314
+Gonda,Mankapur (NP),9461
+Gonda,"Indian Tehephone Industry, Mankapur (Special Gram) (CT)",6998
+Siddharthnagar,Barhani Bazar (NP),14492
+Siddharthnagar,Shohratgarh (NP),9326
+Siddharthnagar,Siddharthnagar (NPP),25422
+Siddharthnagar,Uska Bazar (NP),24444
+Siddharthnagar,Bansi (NPP),41057
+Siddharthnagar,Itwa (CT),8253
+Siddharthnagar,Domariyaganj (NP),30698
+Siddharthnagar,Hallaur (CT),6999
+Basti,Harraiya (NP),9158
+Basti,Bhabnan Bazar (NP),14282
+Basti,Basti (NPP),114657
+Sant Kabir Nagar,Mehdawal (NP),27897
+Sant Kabir Nagar,Khalilabad (NPP),47847
+Sant Kabir Nagar,Maghar (NP),19181
+Sant Kabir Nagar,Bagh Nagar Urf Bakhira (CT),8477
+Sant Kabir Nagar,Ledwa Mahua (CT),13844
+Sant Kabir Nagar,Hariharpur (NP),11285
+Mahrajganj,Nautanwa (NPP),33753
+Mahrajganj,Jugauli (CT),6286
+Mahrajganj,Nichlaul (NP),18414
+Mahrajganj,Siswa Bazar (NP),20963
+Mahrajganj,Anandnagar (NP),10113
+Mahrajganj,Ghughuli (NP),11271
+Mahrajganj,Maharajganj (NPP),33930
+Gorakhpur,Pipiganj (NP),13517
+Gorakhpur,Sahjanwan (NP),32886
+Gorakhpur,Piprayli Bujurg (CT),6270
+Gorakhpur,Gorakhpur (M Corp.),673446
+Gorakhpur,Pipraich (NP),15621
+Gorakhpur,Harsewakpur No.2 (CT),8534
+Gorakhpur,Jangl Hakeem No 2 (CT),8328
+Gorakhpur,Bargo (CT),7139
+Gorakhpur,Lahsari (CT),5051
+Gorakhpur,Air Force Area (CT),4581
+Gorakhpur,Mundera Bazar (NP),10818
+Gorakhpur,Bansgaon (NP),15313
+Gorakhpur,Gola Bazar (NP),13335
+Gorakhpur,Barhalganj (NP),21290
+Kushinagar,Khadda (NP),16117
+Kushinagar,Padrauna (NPP),49723
+Kushinagar,Ramkola (NP),14433
+Kushinagar,Kaptanganj (NP),23526
+Kushinagar,Hata (NP),12801
+Kushinagar,Kushinagar (NP),22214
+Kushinagar,Fazi Nagar (CT),6216
+Kushinagar,Sewarhi (NP),23077
+Deoria,Gauri Bazar (NP),6468
+Deoria,Rampur Karkhana (NP),9943
+Deoria,Deoria (NPP),129479
+Deoria,Rudrapur (NP),34014
+Deoria,Gaura Barhaj (NPP),36459
+Deoria,Bhatni Bazar (NP),15352
+Deoria,Majhauliraj (NP),20818
+Deoria,Salempur (NP),21124
+Deoria,Lar (NP),28307
+Deoria,Bhatpar Rani (NP),14839
+Azamgarh,Atrauliya (NP),9374
+Azamgarh,Mahul Khas Or Mahul (CT),6246
+Azamgarh,Phulpur (NP),9329
+Azamgarh,Sarai Mir (NP),19055
+Azamgarh,Nizamabad (NP),13848
+Azamgarh,Hafizpur (CT),8195
+Azamgarh,Amilo (CT),30339
+Azamgarh,Ibrahimpur (CT),7853
+Azamgarh,Barahatir Jagdishpur (CT),15367
+Azamgarh,Satiyava (CT),6225
+Azamgarh,Chak Sikari (CT),8820
+Azamgarh,Palhni (CT),5189
+Azamgarh,Azamgarh (NPP),110983
+Azamgarh,Mubarakpur (NPP),70463
+Azamgarh,Azmatgarh (NP),12160
+Azamgarh,Jiyanpur (NP),11816
+Azamgarh,Bilariaganj (NP),13096
+Azamgarh,Mahrajganj (NP),6735
+Azamgarh,Katghar Lalganj (NP),13467
+Azamgarh,Mehnagar (NP),14841
+Mau,Dohrighat (NP),11799
+Mau,Amila (NP),5234
+Mau,Ghosi (NP),39165
+Mau,Chakmano Urf Dargah (CT),4837
+Mau,Kopaganj (NP),34782
+Mau,Adari (NP),13717
+Mau,Maunath Bhanjan (NPP),278745
+Mau,Para (CT),6427
+Mau,Ratanpura (CT),4405
+Mau,Kurthi Jafarpur (CT),14157
+Mau,Muhammadabad (NP),41780
+Mau,Walidpur (CT),25589
+Mau,Atrari (CT),5555
+Mau,Khairabad (CT),13016
+Ballia,Belthara Road (NP),20404
+Ballia,Sikanderpur (NP),23986
+Ballia,Rasra (NPP),31765
+Ballia,Chitbara Gaon (NP),21879
+Ballia,Ballia (NPP),104424
+Ballia,Middha (CT),6523
+Ballia,Premchak Urf Baheri (CT),7063
+Ballia,Maniyar (NP),19890
+Ballia,Bansdih (NP),21201
+Ballia,Sahatwar (NP),20615
+Ballia,Reoti (NP),26359
+Jaunpur,Shahganj (NPP),26556
+Jaunpur,Khetasarai (NP),19438
+Jaunpur,Mogra Badshahpur (NPP),20004
+Jaunpur,Machhlishahr (NP),26107
+Jaunpur,Jaunpur (NPP),180362
+Jaunpur,Jafarabad (NP),10792
+Jaunpur,Gaura (CT),5618
+Jaunpur,Banjarepur (CT),5108
+Jaunpur,Sadatmasaura (CT),4800
+Jaunpur,Mariahu (NP),22778
+Jaunpur,Dhanauha (CT),6212
+Jaunpur,Kerakat (NP),13525
+Jaunpur,Mahimapur (CT),5280
+Ghazipur,Sadat (NP),12361
+Ghazipur,Saidpur (NP),24338
+Ghazipur,Jangipur (NP),12223
+Ghazipur,Ghazipur (NPP + OG),121020
+Ghazipur,Bahadurganj (NP),19992
+Ghazipur,Mohammadabad (NPP),38328
+Ghazipur,Dildarnagar Fatehpur Bazar (NP),12855
+Ghazipur,Zamania (NPP),33243
+Chandauli,Sakaldiha (CT),7394
+Chandauli,Mughalsarai (NPP),109650
+Chandauli,Mughalsarai Railway Settlement (ITS),20441
+Chandauli,Chandauli (NP),23020
+Chandauli,Saiyad Raza (NP),18315
+Chandauli,Bahadurpur (CT),8515
+Chandauli,Madiya (CT),7891
+Chandauli,Chaurhat (CT),7971
+Chandauli,Satpokhari (CT),13757
+Chandauli,Dulhipur (CT),8243
+Chandauli,Chakia (NP),17356
+Varanasi,Baragaon (CT),11383
+Varanasi,Sir Gobardhan (CT),11350
+Varanasi,Chhitpur (CT),12156
+Varanasi,Bhagawanpur (CT),7269
+Varanasi,Umarha (CT),6429
+Varanasi,Lerhupur (CT),6934
+Varanasi,Asapur (CT),6153
+Varanasi,Salarpur (CT),10126
+Varanasi,Susuwahi (CT),10454
+Varanasi,Gaura Kala (CT),4653
+Varanasi,Sarai Mohana (CT),4824
+Varanasi,Suzabad (CT),15384
+Varanasi,Kotwa (CT),14394
+Varanasi,Lohta (CT),25596
+Varanasi,Phulwaria (CT),20466
+Varanasi,Shivdaspur (CT),16405
+Varanasi,Kandwa (CT),11685
+Varanasi,Kotwa (CT),5825
+Varanasi,Lahartara  (CT),5124
+Varanasi,Jalal Patti (CT),6033
+Varanasi,Harpalpur (CT),7710
+Varanasi,Gangapur (NP),7561
+Varanasi,Varanasi (CB),14119
+Varanasi,Maruadih Railway Settlement (ITS),14298
+Varanasi,Varanasi (M Corp.),1198491
+Varanasi,Ramnagar (NPP),49132
+Varanasi,Benipur (CT),12470
+Varanasi,Kallipur (CT),6295
+Varanasi,Amara Khaira Chak (CT),6577
+Varanasi,Dindaspur (CT),6352
+Varanasi,Birbhanpur (CT),8233
+Varanasi,Kachnar (CT),5870
+Varanasi,Chhitauni (CT),6195
+Varanasi,Chandpur (CT),6427
+Varanasi,Maheshpur (CT),5553
+Varanasi,Kakarmatta (CT),7377
+Varanasi,Kesaripur (CT),5381
+Varanasi,Parmanandpur (CT),5139
+Varanasi,Maruadih  (CT),11228
+Sant Ravidas Nagar (Bhadohi),Suriyawan (NP),18843
+Sant Ravidas Nagar (Bhadohi),Nai Bazar (NP),13408
+Sant Ravidas Nagar (Bhadohi),Bhadohi (NPP),94620
+Sant Ravidas Nagar (Bhadohi),Hariyawan (CT),6769
+Sant Ravidas Nagar (Bhadohi),Gyanpur (NP),12808
+Sant Ravidas Nagar (Bhadohi),Gopiganj (NPP),19058
+Sant Ravidas Nagar (Bhadohi),Jakhaon (CT),6286
+Sant Ravidas Nagar (Bhadohi),Lachhiman Patti (CT),5580
+Sant Ravidas Nagar (Bhadohi),Khamaria (NP),25929
+Sant Ravidas Nagar (Bhadohi),Ghosia Bazar (NP),20760
+Sant Ravidas Nagar (Bhadohi),Gird Baragaon (CT),5241
+Mirzapur,Mirzapur-cum-Vindhyachal (NPP),234871
+Mirzapur,Kachhwa (NP),15958
+Mirzapur,Anurudhpur Purab Patti (CT),4568
+Mirzapur,Tilthi (CT),7665
+Mirzapur,Kataka (CT),4926
+Mirzapur,Pipara Dand (CT),5420
+Mirzapur,Bharuhana (CT),6629
+Mirzapur,Chunar (NPP),37185
+Mirzapur,Ahraura (NPP),24967
+Mirzapur,Garauri (CT),5378
+Sonbhadra,Ghorawal (NP),7291
+Sonbhadra,Khariya (CT),10482
+Sonbhadra,Jamshila (CT),7923
+Sonbhadra,Anpara (CT),17978
+Sonbhadra,Parasi (CT),23966
+Sonbhadra,Kakari (CT),5221
+Sonbhadra,Pipri (NP),15063
+Sonbhadra,Kanaudia Chamical & Industries Ltd. (Renukoot) (ITS),3631
+Sonbhadra,Kota (CT),13409
+Sonbhadra,Hindalco Industries Ltd. (Renukoot) (ITS),41792
+Sonbhadra,Renukoot (NP + OG),20076
+Sonbhadra,Dudhi (NP),12560
+Sonbhadra,Villimar Kundi (CT),21082
+Sonbhadra,Obra (NP),46574
+Sonbhadra,Chopan (NP),14302
+Sonbhadra,Churk Ghurma (NP),6883
+Sonbhadra,Sonbhadra (NPP),36689
+Sonbhadra,Bijpur (CT),9420
+Etah,Raja Ka Rampur (NP),11644
+Etah,Aliganj (NPP),28396
+Etah,Jaithara (NP),12009
+Etah,Sakit (NP),8089
+Etah,Etah (NPP),118517
+Etah,Marehra (NPP),19542
+Etah,Nidhauli Kalan (NP),8418
+Etah,Bhagipur (CT),12414
+Etah,Jalesar (NPP),38130
+Etah,Awagarh (NP),10983
+Kanshiram Nagar,Soron (NPP),27468
+Kanshiram Nagar,Bilram (NP),12429
+Kanshiram Nagar,Kasganj (NPP),101277
+Kanshiram Nagar,Sahawar (NP),24067
+Kanshiram Nagar,Amanpur (NP),10830
+Kanshiram Nagar,Mohanpur (NP),4919
+Kanshiram Nagar,Ganj Dundawara (NPP),45385
+Kanshiram Nagar,Patiyali (NP),14366
+Kanshiram Nagar,Sidhpura (NP),15740
+Kanshiram Nagar,Bhargain (NP),21891
+Kanshiram Nagar,Sujavalpur (CT),9835
